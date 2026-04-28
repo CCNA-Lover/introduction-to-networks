@@ -20,7 +20,7 @@ Fill out the tables below with the appropriate answers given the IPv4 address, o
 |IPv4 Address of Last Host on this Subnet||
 |IPv4 Broadcast Address on this Subnet||
 
-## Problem 2:5
+## Problem 2:55
 ### Given:
 |Network Properties|Value|
 |:---|:---|
